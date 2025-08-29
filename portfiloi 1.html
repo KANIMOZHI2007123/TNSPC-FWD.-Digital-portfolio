@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+    body {
+      background: #f5f5f5;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: #222;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2.5rem;
+    }
+    nav {
+      margin-top: 10px;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    #about img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      margin-bottom: 20px;
+    }
+    #projects .card {
+      background: #fff;
+      padding: 20px;
+      margin: 15px;
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+      /* Skills */
+    .skills ul {
+      text-align: center;
+      list-style: none;
+      padding: 0;
+
+    }
+    .skills li {
+      background: #fff;
+      margin: 8px auto;
+      text-align: center;
+      padding: 10px;
+      border-radius: 5px;
+      width: 250px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    }
+    #contact form {
+      display: flex;
+      flex-direction: column;
+    }
+    #contact input, #contact textarea {
+      margin-bottom: 15px;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    #contact button {
+      background: #222;
+      color: #fff;
+      padding: 10px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #222;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My Portfolio</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- About Me -->
+  <section>
+    <div style="text-align:center;">
+    <h2>About Me</h2>
+    <img src="C:\Users\harid\OneDrive\Desktop\kanimozhi nm\kani.jpg"width="150" alt="My Photo">
+    <p><strong>Name:</strong> Kanimozhi N</p>
+    <p><strong>Age:</strong> 18</p>
+    <p><strong>DOB:</strong> 09-06-2007</p>
+    <p><strong>Education:</strong> B.Sc. Computer Science (2024 - 2027)</p>
+    <p><strong>Location:</strong> 594, Mettu street, vellimedupettai, Tamil Nadu</p>
+    <p><strong>Interests:</strong> Web Development, Programming, and Reading books</p>
+    </div>
+    </section>
+
+  <section id="projects">
+    <h2 style="text-align:center;">My Projects</h2>
+    <div style="display:flex; flex-wrap:wrap; justify-content:center;">
+      <div class="card">
+        <h3>Project One</h3>
+        <p>A brief description of the project goes here.</p>
+      </div>
+      <div class="card">
+        <h3>Project Two</h3>
+        <p>A brief description of the project goes here.</p>
+      </div>
+      <div class="card">
+        <h3>Project Three</h3>
+        <p>A brief description of the project goes here.</p>
+      </div>
+    </div>
+  </section>
+  <!-- Skills -->
+  <section class="skills">
+    <h2 style="text-align:center;">My Skills</h2>
+    <ul>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+      <li>Basic Python</li>
+    </ul>
+  </section>
+  <section id="contact">
+    <h2 style="text-align:center;">Contact Me</h2>
+    <form onsubmit="sendMessage(event)">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Your Name. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    function sendMessage(e){
+      e.preventDefault();
+      alert('Thank you for reaching out! I will get back to you soon.');
+      e.target.reset();
+    }
+  </script>
+</body>
+</html>
